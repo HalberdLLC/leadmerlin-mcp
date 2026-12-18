@@ -3,6 +3,8 @@
 [![LeadMerlin MCP server](https://glama.ai/mcp/servers/HalberdLLC/leadmerlin-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HalberdLLC/leadmerlin-mcp)
 [![LeadMerlin MCP connector](https://glama.ai/mcp/connectors/com.leadmerlin/leadmerlin/badges/score.svg)](https://glama.ai/mcp/connectors/com.leadmerlin/leadmerlin)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-halberdllc-leadmerlin-mcp-cb2ad692/badge.svg)](https://www.tensorblock.co/mcp/servers/github-halberdllc-leadmerlin-mcp-cb2ad692)
+
 Find local businesses by niche and city from any MCP client (Claude, Cursor, VS Code, n8n…), with each one enriched: owner name, emails checked against the mail server, phone line type (mobile / landline / VoIP) and the tech its website runs.
 
 - **Remote server (no install):** `https://api.leadmerlin.com/mcp` (Streamable HTTP)
